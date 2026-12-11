@@ -1,7 +1,7 @@
 {
   "dealership": "Harmony Acura",
-  "generated_at": "2026-12-09T22:21:46",
-  "vehicle_count": 152,
+  "generated_at": "2026-12-10T22:46:16",
+  "vehicle_count": 147,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -30,14 +30,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Nissan Altima 2009 for salein Kelowna",
-      "vin": "1N4AL21E49C149823",
-      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/32cf786c8c33.html",
-      "condition": "used",
-      "price": 6499.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Honda Odyssey 2011 for salein Kelowna",
       "vin": "5FNRL5H90BB503000",
       "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/86df7c74b593.html",
@@ -58,7 +50,7 @@
       "vin": "1GNKVGKD5EJ348937",
       "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/b23c02a181d8.html",
       "condition": "used",
-      "price": 11900.0,
+      "price": 11500.0,
       "price_currency": "CAD"
     },
     {
@@ -74,7 +66,7 @@
       "vin": "KNDJP3A54E7080543",
       "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/eef08a6ef39c.html",
       "condition": "used",
-      "price": 12990.0,
+      "price": 12500.0,
       "price_currency": "CAD"
     },
     {
@@ -86,19 +78,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Acura TLX 2015 for salein Kelowna",
-      "vin": "19UUB3F70FA802294",
-      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/46eb11f8e102.html",
-      "condition": "used",
-      "price": 23990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford Escape 2015 for salein Kelowna",
       "vin": "1FMCU9G92FUB52935",
       "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/203039b61b8f.html",
       "condition": "used",
-      "price": 11990.0,
+      "price": 11500.0,
       "price_currency": "CAD"
     },
     {
@@ -130,7 +114,7 @@
       "vin": "YV4612HK2G1008756",
       "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/982733173877.html",
       "condition": "used",
-      "price": 15990.0,
+      "price": 15500.0,
       "price_currency": "CAD"
     },
     {
@@ -238,14 +222,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Honda Civic Coupe 2020 for salein Kelowna",
-      "vin": "2HGFC4B67LH401315",
-      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/17001f14f46f.html",
-      "condition": "used",
-      "price": 19990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Honda Ridgeline 2020 for salein Kelowna",
       "vin": "5FPYK3F53LB501186",
       "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/6ef768ec3c6b.html",
@@ -299,14 +275,6 @@
       "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/6ac0cda40617.html",
       "condition": "used",
       "price": 23987.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Honda CR-V 2022 for salein Kelowna",
-      "vin": "2HKRW2H27NH200018",
-      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/54ea06c0f28f.html",
-      "condition": "used",
-      "price": 29995.0,
       "price_currency": "CAD"
     },
     {
@@ -379,14 +347,6 @@
       "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/30869be42799.html",
       "condition": "used",
       "price": 34896.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Honda Civic Sedan 2023 for salein Kelowna",
-      "vin": "2HGFE2F26PH107982",
-      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/d42176050c20.html",
-      "condition": "used",
-      "price": 27990.0,
       "price_currency": "CAD"
     },
     {
@@ -534,11 +494,51 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Subaru Forester 2024 for salein Kelowna",
+      "vin": "JF2SKEFC0RH469560",
+      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/e78afc95bab8.html",
+      "condition": "used",
+      "price": 30916.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Subaru Outback 2024 for salein Kelowna",
+      "vin": "4S4BTDLC2R3207526",
+      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/c429c6141838.html",
+      "condition": "used",
+      "price": 39994.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi Q5 2025 for salein Kelowna",
+      "vin": "WA12AAGU7S2018937",
+      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/ebc9d424c31d.html",
+      "condition": "used",
+      "price": 44990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Genesis GV70 2025 for salein Kelowna",
+      "vin": "KMUMADTB6SU216737",
+      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/0f3038a057a3.html",
+      "condition": "used",
+      "price": 49494.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Honda CR-V 2025 for salein Kelowna",
       "vin": "2HKRS4H22SH107619",
       "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/ce96b13a4e27.html",
       "condition": "used",
       "price": 36827.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda CR-V Hybrid 2025 for salein Kelowna",
+      "vin": "2HKRS6H95SH213099",
+      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/50a5e11471bc.html",
+      "condition": "used",
+      "price": 40899.0,
       "price_currency": "CAD"
     },
     {
@@ -639,17 +639,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2009 Nissan Altima 2.5 Sin Kelowna",
-      "vin": "1N4AL21E49C149823",
-      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/143137aa4f1d.html",
-      "year": 2009,
-      "make": "Nissan",
-      "model": "Altima",
-      "condition": "used",
-      "price": 6499.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2011 Honda Odyssey Touringin Kelowna",
       "vin": "5FNRL5H90BB503000",
       "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/6a1e561adc5e.html",
@@ -690,7 +679,7 @@
       "make": "Chevrolet",
       "model": "Traverse",
       "condition": "used",
-      "price": 11900.0,
+      "price": 11500.0,
       "price_currency": "CAD"
     },
     {
@@ -712,7 +701,7 @@
       "make": "Kia",
       "model": "Soul",
       "condition": "used",
-      "price": 12990.0,
+      "price": 12500.0,
       "price_currency": "CAD"
     },
     {
@@ -727,17 +716,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Acura TLX Elitein Kelowna",
-      "vin": "19UUB3F70FA802294",
-      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/42002056f70f.html",
-      "year": 2015,
-      "make": "Acura",
-      "model": "TLX",
-      "condition": "used",
-      "price": 23990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2015 Ford Escape SEin Kelowna",
       "vin": "1FMCU9G92FUB52935",
       "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/bceb184302d3.html",
@@ -745,7 +723,7 @@
       "make": "Ford",
       "model": "Escape",
       "condition": "used",
-      "price": 11990.0,
+      "price": 11500.0,
       "price_currency": "CAD"
     },
     {
@@ -789,7 +767,7 @@
       "make": "Volvo",
       "model": "V60",
       "condition": "used",
-      "price": 15990.0,
+      "price": 15500.0,
       "price_currency": "CAD"
     },
     {
@@ -892,6 +870,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 Honda Accord Sedan LXin Kelowna",
+      "vin": "1HGCV1F16KA804693",
+      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/9b157dba4ec7.html",
+      "year": 2019,
+      "make": "Honda",
+      "model": "Accord",
+      "condition": "used",
+      "price": 26500.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2019 Nissan Pathfinder SL Premiumin Kelowna",
       "vin": "5N1DR2MM8KC600424",
       "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/9ba49a3dbf68.html",
@@ -900,17 +889,6 @@
       "model": "Pathfinder",
       "condition": "used",
       "price": 18844.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Honda Civic Coupe LXin Kelowna",
-      "vin": "2HGFC4B67LH401315",
-      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/56c382877e22.html",
-      "year": 2020,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "used",
-      "price": 19990.0,
       "price_currency": "CAD"
     },
     {
@@ -969,6 +947,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Audi A4 Komfortin Kelowna",
+      "vin": "WAUAAAF40PN016808",
+      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/d81bb57e5638.html",
+      "year": 2023,
+      "make": "Audi",
+      "model": "A4",
+      "condition": "used",
+      "price": 26987.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Kia Fortein Kelowna",
       "vin": "3KPF34ADXPE586203",
       "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/fe14415bc6d8.html",
@@ -991,58 +980,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Subaru Forester ",
-      "vin": "JF2SKEFC0RH469560",
-      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/e78afc95bab8.html",
+      "name": "2024 Mitsubishi Eclipse Cross ESin Kelowna",
+      "vin": "JA4ATUAA0RZ617119",
+      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/dec317bfc543.html",
       "year": 2024,
-      "make": "Subaru",
-      "model": "Forester",
+      "make": "Mitsubishi",
+      "model": "Eclipse Cross",
       "condition": "used",
-      "price": 32500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Subaru Outback ",
-      "vin": "4S4BTHND8R3265556",
-      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/c429c6141838.html",
-      "year": 2024,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "used",
-      "price": 39999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Audi Q5 ",
-      "vin": "WA12AAGU7S2018937",
-      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/ebc9d424c31d.html",
-      "year": 2025,
-      "make": "Audi",
-      "model": "Q5",
-      "condition": "used",
-      "price": 48387.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Genesis GV70 ",
-      "vin": "KMUMADTB6SU216737",
-      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/0f3038a057a3.html",
-      "year": 2025,
-      "make": "Genesis",
-      "model": "GV70",
-      "condition": "used",
-      "price": 53799.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Honda CR-V Hybrid ",
-      "vin": "2HKRS6H95SH213099",
-      "url": "https://willyml1979-dotcom.github.io/harmony-acura-mirror/used/50a5e11471bc.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "CR-V Hybrid",
-      "condition": "used",
-      "price": 43990.0,
+      "price": 25493.0,
       "price_currency": "CAD"
     },
     {
